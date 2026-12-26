@@ -1,0 +1,6 @@
+Satir sayisi: 6362620 dolandiricilik: 8213
+Test satiri: 636262 test dolandiricilik: 817
+Dogruluk: 0.9997312427899199
+Precision: 0.9007 Recall: 0.8886 F1: 0.8946
+Hepsine Fraud degil dersem dogruluk: 0.9987159377740616
+Ornek tahmin [4, 9000.60, 9000.60, 0.0]: [1]
