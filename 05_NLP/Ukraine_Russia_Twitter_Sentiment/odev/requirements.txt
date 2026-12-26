@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn==1.5.2
+matplotlib==3.9.2
+seaborn==0.13.2
+wordcloud==1.9.6
+joblib
+jupyter
+nltk==3.10.4
+textblob==0.20.1
