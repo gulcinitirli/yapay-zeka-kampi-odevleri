@@ -1,0 +1,7 @@
+streamlit>=1.50
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+pillow
+numpy==1.26.4
+pandas
