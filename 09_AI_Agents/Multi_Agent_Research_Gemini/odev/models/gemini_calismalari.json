@@ -1,0 +1,166 @@
+{
+ "calismalar": [
+  {
+   "konu": "CRISPR gene editing",
+   "model": "Qwen2.5 3B Instruct (yerel)",
+   "plan_ham": "1.\nWhat are the primary mechanisms and applications of CRISPR gene editing technology?\n\n2.\nHow has CRISPR technology been used in genetic research and what are the ethical considerations surrounding its use?\n\n3.\nWhat are the potential future developments and challenges in CRISPR gene editing technology?",
+   "plan": [
+    "What are the primary mechanisms and applications of CRISPR gene editing technology?",
+    "How has CRISPR technology been used in genetic research and what are the ethical considerations surrounding its use?",
+    "What are the potential future developments and challenges in CRISPR gene editing technology?"
+   ],
+   "notlar": [
+    {
+     "soru": "What are the primary mechanisms and applications of CRISPR gene editing technology?",
+     "sorgu": "CRISPR mechanisms applications",
+     "baslik": "CRISPR",
+     "metin": "CRISPR (; acronym for clustered regularly interspaced short palindromic repeats) is a family of DNA sequences found in the genomes of prokaryotic organisms (bacteria and archaea). Each sequence within an individual prokaryotic CRISPR is derived from a DNA fragment of a bacteriophage that had previously infected the prokaryote or one of its ancestors. These sequences are used to detect and destroy DNA from similar bacteriophages during subsequent infections. Hence these sequences play a key role in the antiviral (i.e. anti-phage) defense system of prokaryotes and provide a form of heritable, acquired immunity. CRISPR is found in approximately 50% of sequenced bacterial genomes and nearly 90% of sequenced archaea.\nCas9 (or \"CRISPR-associated protein 9\") is an enzyme that uses CRISPR sequences as a guide to recognize and open up specific strands of DNA that are complementary to the CRISPR sequence. Cas9 enzymes together with CRISPR sequences form the basis of a technology known as CRISPR-Cas9 that can be used to edit genes within living organisms. This editing process has a wide variety",
+     "onbellekten": false
+    },
+    {
+     "soru": "How has CRISPR technology been used in genetic research and what are the ethical considerations surrounding its use?",
+     "sorgu": "CRISPR technology genetic research ethics",
+     "baslik": "CRISPR gene editing",
+     "metin": "CRISPR gene editing (; an abbreviation for \"clustered regularly interspaced short palindromic repeats\") is a genetic engineering technique in molecular biology by which the genomes of living organisms may be modified. It is based on a simplified version of the bacterial CRISPR-Cas9 antiviral defense system. By delivering the Cas9 nuclease complexed with a synthetic guide RNA (gRNA) into a cell, the cell's genome can be cut at a desired location, allowing existing genes to be removed or new ones added in vivo (\"within the living\").\nThe technique is considered highly significant in biotechnology and medicine as it enables in vivo genome editing and is considered exceptionally precise, cost-effective, and efficient. It can be used in the creation of new medicines, agricultural products, and genetically modified organisms, or as a means of controlling pathogens and pests. It also offers potential in the treatment of inherited genetic diseases as well as diseases arising from somatic mutations, such as cancer. However, its use in human germline genetic modification is highly controversial",
+     "onbellekten": false
+    },
+    {
+     "soru": "What are the potential future developments and challenges in CRISPR gene editing technology?",
+     "sorgu": "CRISPR gene editing future developments challenges",
+     "baslik": "CRISPR gene editing",
+     "metin": "CRISPR gene editing (; an abbreviation for \"clustered regularly interspaced short palindromic repeats\") is a genetic engineering technique in molecular biology by which the genomes of living organisms may be modified. It is based on a simplified version of the bacterial CRISPR-Cas9 antiviral defense system. By delivering the Cas9 nuclease complexed with a synthetic guide RNA (gRNA) into a cell, the cell's genome can be cut at a desired location, allowing existing genes to be removed or new ones added in vivo (\"within the living\").\nThe technique is considered highly significant in biotechnology and medicine as it enables in vivo genome editing and is considered exceptionally precise, cost-effective, and efficient. It can be used in the creation of new medicines, agricultural products, and genetically modified organisms, or as a means of controlling pathogens and pests. It also offers potential in the treatment of inherited genetic diseases as well as diseases arising from somatic mutations, such as cancer. However, its use in human germline genetic modification is highly controversial",
+     "onbellekten": false
+    }
+   ],
+   "rapor": "### Report on CRISPR Gene Editing\n\n**Introduction:**\nCRISPR gene editing is a revolutionary technique based on the bacterial CRISPR-Cas9 system, which allows for precise modification of the genome of living organisms. This technology has significant implications in genetic research, medicine, agriculture, and biotechnology.\n\n**Key Findings:**\n- **Mechanisms:** CRISPR-Cas9 uses CRISPR sequences and Cas9 enzymes to cut DNA at specific locations, enabling the editing of genes. This process is highly precise, cost-effective, and efficient.\n- **Applications:** CRISPR-Cas9 can be used to create new medicines, genetically modified organisms, and control pathogens and pests. It also offers potential in treating genetic diseases and cancer.\n- **Ethical Considerations:** The use of CRISPR in human germline genetic modification is highly controversial due to potential long-term genetic impacts.\n\n**Conclusion:**\nCRISPR gene editing is a powerful tool with vast potential applications in various fields. However, its use raises significant ethical concerns, particularly regarding its potential long-term impacts on human genetics. Further research and regulation are necessary to harness its benefits while mitigating risks.",
+   "notsuz_rapor": "**Report on CRISPR Gene Editing**\n\n**Introduction:** CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) gene editing technology is a revolutionary method for editing DNA sequences in living cells and organisms. It allows for precise and efficient modification of genetic material, offering potential applications in disease treatment, genetic disorders, and agricultural biotechnology.\n\n**Key Points:**\n- CRISPR technology uses RNA-guided Cas9 enzymes to target and cut specific DNA sequences.\n- It is highly precise, allowing for the modification of single nucleotide changes or larger segments of DNA.\n- CRISPR has been successfully applied in various organisms, including humans, to correct genetic mutations.\n- The technology is relatively inexpensive and relatively easy to use, making it accessible for both research and clinical applications.\n\n**Conclusion:** CRISPR gene editing represents a significant advancement in genetic modification. Its precise and efficient nature makes it a promising tool for treating genetic diseases and improving agricultural productivity. However, ethical considerations and safety concerns must be addressed to ensure its responsible use.",
+   "destek_notlu": null,
+   "destek_notsuz": null,
+   "kelime_notlu": 0.574,
+   "kelime_notsuz": 0.5,
+   "sure_sn": 78.0
+  },
+  {
+   "konu": "James Webb Space Telescope",
+   "model": "Qwen2.5 3B Instruct (yerel)",
+   "plan_ham": "1.\nWhat are the primary scientific objectives of the James Webb Space Telescope?\n\n2.\nHow does the James Webb Space Telescope differ from previous space telescopes in terms of its design and capabilities?\n\n3.\nWhat are the key challenges and risks associated with the James Webb Space Telescope's mission?",
+   "plan": [
+    "What are the primary scientific objectives of the James Webb Space Telescope?",
+    "How does the James Webb Space Telescope differ from previous space telescopes in terms of its design and capabilities?",
+    "What are the key challenges and risks associated with the James Webb Space Telescope's mission?"
+   ],
+   "notlar": [
+    {
+     "soru": "What are the primary scientific objectives of the James Webb Space Telescope?",
+     "sorgu": "Primary scientific objectives of James Webb Space Telescope",
+     "baslik": "Hubble Space Telescope",
+     "metin": "The Hubble Space Telescope (HST or Hubble) is a space telescope that was launched into low Earth orbit in 1990 on STS-31 and remains in operation. It is regarded as one of the largest and most versatile space telescopes, renowned as a vital research tool and as a public relations boon for astronomy. The Hubble Space Telescope is named after astronomer Edwin Hubble and is one of NASA's Great Observatories. The Space Telescope Science Institute (STScI) selects Hubble's targets and processes the resulting data, while the Goddard Space Flight Center (GSFC) controls the spacecraft.\nHubble features a 2.4 m (7 ft 10 in) mirror, and its five main instruments observe in the ultraviolet, visible, and near-infrared regions of the electromagnetic spectrum. Hubble's orbit outside the distortion of Earth's atmosphere allows it to capture extremely high-resolution images with substantially lower background light than ground-based telescopes. It has recorded some of the most detailed visible light images, such as the Gigapixels of Andromeda, which allows a view into deep space. Many Hubble observati",
+     "onbellekten": false
+    },
+    {
+     "soru": "How does the James Webb Space Telescope differ from previous space telescopes in terms of its design and capabilities?",
+     "sorgu": "James Webb Space Telescope design capabilities",
+     "baslik": "James Webb Space Telescope",
+     "metin": "The James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope. This enables investigations across many fields of astronomy and cosmology, such as observation of the first stars and the formation of the first galaxies, and detailed atmospheric characterization of potentially habitable exoplanets.\nDespite Webb's mirror diameter being 2.7 times larger than that of the Hubble Space Telescope, it produces images of comparable resolution because it observes in the infrared spectrum, which has longer wavelengths than the Hubble's visible spectrum. The longer the wavelength the telescope is designed to observe, the larger the information-gathering surface (mirrors in the infrared spectrum or antenna area in the millimeter and radio ranges) required to achieve the desired resolution.\nThe Webb was launched on 25 December 2021 on an Ariane 5 rocket from Kourou, Frenc",
+     "onbellekten": false
+    },
+    {
+     "soru": "What are the key challenges and risks associated with the James Webb Space Telescope's mission?",
+     "sorgu": "Key challenges risks James Webb Space Telescope",
+     "baslik": "James Webb Space Telescope",
+     "metin": "The James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope. This enables investigations across many fields of astronomy and cosmology, such as observation of the first stars and the formation of the first galaxies, and detailed atmospheric characterization of potentially habitable exoplanets.\nDespite Webb's mirror diameter being 2.7 times larger than that of the Hubble Space Telescope, it produces images of comparable resolution because it observes in the infrared spectrum, which has longer wavelengths than the Hubble's visible spectrum. The longer the wavelength the telescope is designed to observe, the larger the information-gathering surface (mirrors in the infrared spectrum or antenna area in the millimeter and radio ranges) required to achieve the desired resolution.\nThe Webb was launched on 25 December 2021 on an Ariane 5 rocket from Kourou, Frenc",
+     "onbellekten": false
+    }
+   ],
+   "rapor": "### Report: James Webb Space Telescope\n\n**Introduction:**\nThe James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy, making it the largest and most sensitive telescope in space. It is equipped with high-resolution and high-sensitivity instruments, enabling investigations across various fields of astronomy and cosmology, including the observation of the first stars and galaxies, and detailed atmospheric characterization of potentially habitable exoplanets.\n\n**Key Findings:**\n- JWST differs from previous space telescopes in its design and capabilities, specifically in its larger mirror diameter (2.7 times that of Hubble) and its ability to observe in the infrared spectrum, which allows it to capture images of objects too old, distant, or faint for Hubble.\n- Despite its larger mirror, JWST produces images of comparable resolution due to its infrared observations, which require a larger information-gathering surface.\n\n**Conclusion:**\nThe James Webb Space Telescope represents a significant advancement in astronomical research, offering unprecedented capabilities for studying the universe's earliest epochs and potentially habitable exoplanets. However, it faces challenges such as the need for precise alignment of its large mirrors and the risks associated with its launch and operation in space.",
+   "notsuz_rapor": "**Report on James Webb Space Telescope**\n\n**Introduction:** The James Webb Space Telescope (JWST) is a next-generation infrared space telescope, designed to observe the universe in unprecedented detail. It is the largest and most powerful space telescope ever launched, with a primary mirror 6.5 meters in diameter. JWST is scheduled to launch in 2021 and will explore the universe from the era of the first stars to the formation of galaxies, planets, and the evolution of our solar system.\n\n**Key Points:**\n1. **Advanced Technology:** Utilizes a sunshield to maintain extremely cold temperatures, allowing it to detect the faint infrared light from distant objects.\n2. **Wide Range of Observations:** Expected to study the atmospheres of exoplanets, observe the formation of galaxies, and explore the early universe.\n3. **Scientific Impact:** Expected to provide insights into the origins of the universe, the formation of stars and planets, and the potential for life beyond Earth.\n\n**Conclusion:** The James Webb Space Telescope promises to revolutionize our understanding of the universe, offering a new window into the cosmos and advancing our knowledge of the origins and evolution of the universe.",
+   "destek_notlu": 1.0,
+   "destek_notsuz": 0.5,
+   "kelime_notlu": 0.625,
+   "kelime_notsuz": 0.356,
+   "sure_sn": 82.5
+  },
+  {
+   "konu": "Solid state batteries",
+   "model": "Qwen2.5 3B Instruct (yerel)",
+   "plan_ham": "1.\nWhat are the primary advantages of solid state batteries over traditional lithium-ion batteries?\n\n2.\nHow do solid state batteries address the safety concerns associated with lithium-ion batteries?\n\n3.\nWhat are the current challenges and future prospects for the development and commercialization of solid state batteries?",
+   "plan": [
+    "What are the primary advantages of solid state batteries over traditional lithium-ion batteries?",
+    "How do solid state batteries address the safety concerns associated with lithium-ion batteries?",
+    "What are the current challenges and future prospects for the development and commercialization of solid state batteries?"
+   ],
+   "notlar": [
+    {
+     "soru": "What are the primary advantages of solid state batteries over traditional lithium-ion batteries?",
+     "sorgu": "Advantages solid state batteries over lithium-ion",
+     "baslik": "Lithium polymer battery",
+     "metin": "A lithium polymer battery, or more correctly, lithium-ion polymer battery (abbreviated as LiPo, LIP, Li-poly, lithium-poly, and others), is a rechargeable battery derived from lithium-ion and lithium-metal battery technology. The primary difference is that instead of using a liquid lithium salt (such as lithium hexafluorophosphate, LiPF6) held in an organic solvent (such as EC/DMC/DEC) as the electrolyte, the battery uses a solid (or semi-solid) polymer electrolyte such as polyethylene glycol (PEG), polyacrylonitrile (PAN), poly(methyl methacrylate) (PMMA) or poly(vinylidene fluoride) (PVdF). Other terms used in the literature for this system include hybrid polymer electrolyte (HPE), where hybrid denotes the combination of the polymer matrix, the liquid solvent, and the salt. \nPolymer electrolytes can be divided into two large categories: dry solid polymer electrolytes (SPE) and gel polymer electrolytes (GPE).\nIn comparison to liquid electrolytes and solid organic electrolytes, polymer electrolytes offer advantages such as increased resistance to variations in the volume of the elect",
+     "onbellekten": false
+    },
+    {
+     "soru": "How do solid state batteries address the safety concerns associated with lithium-ion batteries?",
+     "sorgu": "How do solid state batteries address lithium-ion safety concerns?",
+     "baslik": "Lithium-ion battery",
+     "metin": "A lithium-ion battery or Li-ion battery is a type of rechargeable battery that uses the reversible intercalation of lithium ions (Li+) into electronically conducting solids to store energy. There are many different varieties, which are usually categorized by the materials used in the cathode. Compared to other rechargeable battery types, they generally have higher specific energy, energy density, and energy efficiency and a longer cycle life and calendar life. In the three decades since Li-ion batteries were first sold in 1991, their volumetric energy density increased threefold while their cost dropped tenfold. In late 2024, global demand passed 1 terawatt-hour per year, while production capacity was more than twice that.\nThe invention and commercialization of Li-ion batteries has had a large impact on technology, as recognized by the 2019 Nobel Prize in Chemistry, which was awarded to contributors to the development of Li-ion batteries. Li-ion batteries have enabled portable consumer electronics, laptop computers, cellular phones, and electric cars. They are used for grid-scale ene",
+     "onbellekten": false
+    },
+    {
+     "soru": "What are the current challenges and future prospects for the development and commercialization of solid state batteries?",
+     "sorgu": "Challenges and prospects of solid state batteries",
+     "baslik": "Sodium-ion battery",
+     "metin": "A sodium-ion battery (NIB, SIB, or Na-ion battery) is a rechargeable battery that uses sodium ions (Na+) as charge carriers. In some cases, its working principle and cell construction are similar to those of lithium-ion battery (LIB) types, but different in that the battery is manufactured with sodium instead of lithium as the intercalating ion. Sodium belongs to the same group in the periodic table as lithium and thus has similar chemical properties; the term 'SIB' likewise describes a family of different chemistries. However, designs such as aqueous batteries are quite different from LIBs.\n\nSIBs received academic and commercial interest in the 2010s and early 2020s, largely due to lithium's high cost, uneven geographic distribution, and environmentally damaging extraction process. Unlike lithium, sodium is abundant, particularly in saltwater. Further, cobalt, copper, and nickel are not required for many types of sodium-ion batteries as they are in Lithium batteries, and abundant iron-based materials (such as NaFeO2 with the FeA3A+/FeA4A+ redox pair) work well in NaA+ batteries. Thi",
+     "onbellekten": false
+    }
+   ],
+   "rapor": "### Report on Solid State Batteries\n\n**Introduction:**\nSolid state batteries represent a significant advancement over traditional lithium-ion batteries, addressing safety concerns and enhancing performance. They use a solid polymer electrolyte instead of a liquid electrolyte, offering increased resistance to volume changes and improved safety.\n\n**Key Findings:**\n1. **Advantages Over Lithium-Ion Batteries:**\n   - Solid state batteries offer enhanced safety due to the absence of flammable liquid electrolytes.\n   - They have higher energy density and longer cycle life compared to traditional lithium-ion batteries.\n   - Solid state batteries can be manufactured with sodium ions, making them more abundant and environmentally friendly.\n\n2. **Safety Concerns:**\n   - Traditional lithium-ion batteries face safety risks due to flammable electrolytes. Solid state batteries mitigate these risks by using solid electrolytes, reducing the likelihood of thermal runaway and fire hazards.\n\n3. **Challenges and Future Prospects:**\n   - Current challenges include the high cost of materials and the need for further research to optimize performance and safety.\n   - Future prospects involve scaling up production and commercialization, leveraging the benefits of solid state batteries for various applications, including electric vehicles and grid storage.\n\n**Conclusion:**\nSolid state batteries represent a promising technological advancement that addresses the safety concerns of traditional lithium-ion batteries while offering enhanced performance. With ongoing research and development, solid state batteries are poised to play a crucial role in the future of energy storage and electric vehicles.",
+   "notsuz_rapor": "**Report on Solid State Batteries**\n\n**Introduction:** Solid state batteries are a promising alternative to traditional lithium-ion batteries, offering higher energy density, faster charging times, and improved safety. They use solid electrolytes instead of liquid ones, reducing the risk of thermal runaway and enhancing overall performance.\n\n**Key Points:**\n- **Safety:** Solid electrolytes prevent short circuits and thermal runaway, making them safer.\n- **Performance:** Higher energy density and faster charging times.\n- **Applications:** Potential for electric vehicles, consumer electronics, and grid storage.\n\n**Conclusion:** Solid state batteries represent a significant advancement in battery technology, poised to revolutionize various industries with their enhanced safety and performance.",
+   "destek_notlu": null,
+   "destek_notsuz": null,
+   "kelime_notlu": 0.406,
+   "kelime_notsuz": 0.297,
+   "sure_sn": 79.2
+  }
+ ],
+ "link_planner": [
+  {
+   "konu": "CRISPR gene editing",
+   "ham": "Here are three specific, answerable questions about CRISPR gene editing:\n\n1. What are the key components and mechanisms of CRISPR-Cas9 gene editing technology?\n2. How has CRISPR technology been used in clinical trials for treating genetic diseases?\n3. What are the ethical considerations and potential risks associated with CRISPR gene editing?\n4. How does CRISPR technology compare to other gene editing techniques in terms of efficiency and specificity?\n5. What are the current regulatory frameworks and guidelines for CRISPR gene editing applications?",
+   "parca": [
+    "Here are three specific",
+    "answerable questions about CRISPR gene editing:\n\n1. What are the key components and mechanisms of CRISPR-Cas9 gene editing technology?\n2. How has CRISPR technology been used in clinical trials for treating genetic diseases?\n3. What are the ethical considerations and potential risks associated with CRISPR gene editing?\n4. How does CRISPR technology compare to other gene editing techniques in terms of efficiency and specificity?\n5. What are the current regulatory frameworks and guidelines for CRISPR gene editing applications?"
+   ],
+   "ham_soru_sayisi": 5
+  },
+  {
+   "konu": "James Webb Space Telescope",
+   "ham": "Here are three specific, answerable questions about the James Webb Space Telescope:\n\n1. What are the primary scientific objectives of the James Webb Space Telescope and how do they differ from those of the Hubble Space Telescope?\n2. How does the James Webb Space Telescope's design and construction address the challenges of operating in space, including temperature extremes and radiation exposure?\n3. What are the key technological innovations that the James Webb Space Telescope employs to achieve its ambitious goals, and how do these innovations compare to those of previous space telescopes?\n4. How does the James Webb Space Telescope's location at the second Lagrange point (L2) of the Earth-Sun system impact its observational capabilities and what are the advantages and disadvantages of this position?\n5. What are the current status and future plans for the James Webb Space Telescope, including any potential upgrades or additional missions?",
+   "parca": [
+    "Here are three specific",
+    "answerable questions about the James Webb Space Telescope:\n\n1. What are the primary scientific objectives of the James Webb Space Telescope and how do they differ from those of the Hubble Space Telescope?\n2. How does the James Webb Space Telescope's design and construction address the challenges of operating in space",
+    "including temperature extremes and radiation exposure?\n3. What are the key technological innovations that the James Webb Space Telescope employs to achieve its ambitious goals",
+    "and how do these innovations compare to those of previous space telescopes?\n4. How does the James Webb Space Telescope's location at the second Lagrange point (L2) of the Earth-Sun system impact its observational capabilities and what are the advantages and disadvantages of this position?\n5. What are the current status and future plans for the James Webb Space Telescope",
+    "including any potential upgrades or additional missions?"
+   ],
+   "ham_soru_sayisi": 5
+  },
+  {
+   "konu": "Solid state batteries",
+   "ham": "Here are three specific, answerable questions about solid state batteries:\n\n1. What are the key advantages and disadvantages of using solid state batteries compared to traditional lithium-ion batteries?\n2. How does the solid electrolyte in solid state batteries differ from the liquid electrolyte in conventional lithium-ion batteries?\n3. What are the current challenges and potential solutions for scaling up solid state battery production?\n4. How do solid state batteries impact the performance and safety of electric vehicles?\n5. What are the main research areas and future directions in the development of solid state batteries?",
+   "parca": [
+    "Here are three specific",
+    "answerable questions about solid state batteries:\n\n1. What are the key advantages and disadvantages of using solid state batteries compared to traditional lithium-ion batteries?\n2. How does the solid electrolyte in solid state batteries differ from the liquid electrolyte in conventional lithium-ion batteries?\n3. What are the current challenges and potential solutions for scaling up solid state battery production?\n4. How do solid state batteries impact the performance and safety of electric vehicles?\n5. What are the main research areas and future directions in the development of solid state batteries?"
+   ],
+   "ham_soru_sayisi": 5
+  }
+ ],
+ "link_virgul_ornegi": {
+  "yanit": "[\"What is CRISPR, and how does it cut DNA?\", \"Which diseases can it treat, and what are the risks?\", \"Who invented it?\"]",
+  "parcalar": [
+   "What is CRISPR",
+   "and how does it cut DNA?",
+   "Which diseases can it treat",
+   "and what are the risks?",
+   "Who invented it?"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+Konu,Ekip,Görev sayısı,Model çağrısı,Önbellekten,Üretilen token,Süre (sn)
+electric bike market,link_aynen,2,2,0,282,35.3
+electric bike market,link_zincirli,2,0,2,0,0.1
+electric bike market,link_zincirsiz,2,1,1,212,19.4
+electric bike market,benim_uc_ajan,3,3,0,635,76.3
+coffee subscription business,link_aynen,2,2,0,220,30.4
+coffee subscription business,link_zincirli,2,0,2,0,0.1
+coffee subscription business,link_zincirsiz,2,1,1,121,11.7
+coffee subscription business,benim_uc_ajan,3,3,0,489,61.5
+online language learning app,link_aynen,2,2,0,209,29.1
+online language learning app,link_zincirli,2,0,2,0,0.1
+online language learning app,link_zincirsiz,2,1,1,244,23.4
+online language learning app,benim_uc_ajan,3,3,0,270,38.6

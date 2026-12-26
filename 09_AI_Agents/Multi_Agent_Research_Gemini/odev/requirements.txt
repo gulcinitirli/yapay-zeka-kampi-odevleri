@@ -1,0 +1,8 @@
+numpy<2
+pandas
+matplotlib
+seaborn
+llama-cpp-python
+huggingface_hub
+requests
+jupyter

@@ -1,0 +1,8 @@
+numpy<2
+pandas
+matplotlib
+seaborn
+joblib
+torch
+gymnasium==0.29.1
+jupyter

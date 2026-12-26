@@ -1,0 +1,8 @@
+numpy<2
+pandas
+matplotlib
+seaborn
+crewai==1.15.54
+llama-cpp-python
+huggingface_hub
+jupyter
