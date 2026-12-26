@@ -1,0 +1,6 @@
+,dogrulama_dogruluk,dogrulama_dogruluk,test_dogruluk,test_dogruluk
+,mean,std,mean,std
+yöntem,,,,
+Artırmasız,0.9541,0.0008,0.9234,0.0011
+Benim artırmam,0.9686,0.0046,0.9605,0.0031
+Link artırması,0.9641,0.0013,0.951,0.0034

@@ -1,0 +1,4 @@
+Koşul,Eğitim doğruluğu,Doğrulama doğruluğu,Test doğruluğu,Test kaybı
+Artırmasız,1.0,0.9565,0.932,0.4257
+Linkin artırması,0.9561,0.9585,0.9517,0.18
+Benim artırmam,0.9751,0.9665,0.9573,0.1793

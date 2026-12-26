@@ -1,0 +1,5 @@
+Yöntem,Top 1,Top 3,Top 5,Perplexity
+Hep en sık kelime,0.0567,0.1115,0.1679,
+Bigram sayım,0.0915,0.2153,0.2669,354.0319
+Link LSTM (12 epoch),0.1138,0.21,0.2654,1290.1826
+Benim LSTM,0.1488,0.2593,0.3213,259.927
