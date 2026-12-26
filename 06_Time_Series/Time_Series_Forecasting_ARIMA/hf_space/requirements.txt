@@ -1,0 +1,6 @@
+streamlit>=1.50
+statsmodels==0.14.4
+scipy
+pandas==2.2.3
+numpy==1.26.4
+joblib>=1.4
